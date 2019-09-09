@@ -1,5 +1,5 @@
 ![Antennas](../../Images/blob/master/headers/antennas.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » **HARDWARE** » **ANTENNAS**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » **ANTENNAS**
 
 #  Welcome to the Antennas wiki!
 
