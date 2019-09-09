@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » **HARDWARE** » [**ANTENNAS**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**ANTENNAS**](./)
 ***
 **Types**\
 Rotary-Antenna\
